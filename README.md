@@ -2,7 +2,8 @@
 
 A static HTML/CSS/JavaScript frontend with a Vercel Node.js serverless API that calls Gemini. Supports up to five PDF/TXT resumes per batch, evidence-backed job matching, skills, gaps, and follow-up questions.
 
-# Live Demo :  https://talentlens-resume-screener.vercel.app/
+# Live Demo :
+https://talentlens-resume-screener.vercel.app/
 
 ## Features
 - No frontend exposure of the Gemini API key.
